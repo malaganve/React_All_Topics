@@ -1,0 +1,63 @@
+.details{
+    font-size:10px;
+    color: darkgoldenrod;
+    
+    
+}
+.buttonclas{
+    background-color: rgb(215, 243, 168);
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.buttonclas:hover {
+  background-color: rgb(236, 119, 119);
+}
+
+
+.mouseover button:hover {
+  background-color: lightblue;
+  cursor: pointer;
+}
+
+.allbuttons{
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin: auto;
+padding: 20px;
+width:200px;
+gap:20px
+}
+.imagclass{
+  width:150px;
+  height:150px;
+}
+
+.post‐item {
+  display:flex;
+  flex-direction: row;
+  border: 1px solid blue;
+  gap:10px;
+  padding: 10px;
+  margin:10px
+}
+.revisionContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap:20px; 
+  margin: auto;
+}
+.revisionItem {
+  border: 2px solid #ed7b7b;
+  padding: 10px;
+  border-radius: 10px;
+}
+.imageClass {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
